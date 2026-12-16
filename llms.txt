@@ -1,0 +1,18 @@
+# Cobeal
+
+> Cobeal is a trusted EPCIC (engineering, procurement, construction, installation and commissioning) partner for critical infrastructure, founded in 1963. The Cobeal Group designs, builds and operates controlled environments; Cobeal Systems, Inc. builds Cobeal's proprietary critical artificial intelligence platform.
+
+## Capabilities
+
+- [EPCIC delivery](https://cobeal.github.io/capabilities/epcic.html): One accountable partner from first study to long-term operation: engineering, procurement, construction, installation, commissioning and maintenance, onshore and offshore.
+- [Vaults and preservation](https://cobeal.github.io/capabilities/vaults-and-preservation.html): Controlled environments that protect what cannot be replaced: archives, art, film and the world’s seed and biodiversity collections.
+- [Cleanrooms and biosafety](https://cobeal.github.io/capabilities/cleanrooms-and-biosafety.html): Design-build cleanrooms to ISO 14644 and GMP for pharmaceuticals, biotechnology, microelectronics, aerospace and medical devices.
+- [Defense infrastructure](https://cobeal.github.io/capabilities/defense-infrastructure.html): Environmental control, protective structures and secure vaults for defense and critical infrastructure.
+- [Circular economy](https://cobeal.github.io/capabilities/circular-economy.html): Cobeal designs, builds and operates waste-to-value facilities that transform waste into localized value platforms.
+
+## Company
+
+- [cobeal.com](https://cobeal.com)
+- [GitHub organization](https://github.com/COBEAL)
+- [Post-quantum security research](https://github.com/sophlaugh/immediate-strategic-security-update)
+- Contact: Info@Cobeal.com

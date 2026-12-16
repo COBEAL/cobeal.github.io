@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="398" height="298" rx="16" fill="#FFFFFF" stroke="#D9DBE8" stroke-width="2"/>
+<rect x="1" y="1" width="398" height="128" rx="16" fill="#242078"/><rect x="1" y="100" width="398" height="29" fill="#242078"/>
+<rect x="1" y="129" width="398" height="5" fill="#B7B7B7"/>
+<g transform="translate(28 28)" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="10" width="52" height="14" rx="2" /><path d="M16 17h40" />
+  <path d="M20 32v8M30 32v14M40 32v8M50 32v14M25 50v8M45 50v8M35 54v8" /></g>
+<text x="28" y="172" font-size="23" font-weight="700" fill="#1B1A3A">Cleanrooms and biosafety</text>
+<text x="28" y="206" font-size="17" fill="#4A4A68">Pharmaceutical, semiconductor</text><text x="28" y="230" font-size="17" fill="#4A4A68">and healthcare, with IQ/OQ/PQ</text><text x="28" y="254" font-size="17" fill="#4A4A68">validation</text>
+</svg>

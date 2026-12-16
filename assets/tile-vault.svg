@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="398" height="298" rx="16" fill="#FFFFFF" stroke="#D9DBE8" stroke-width="2"/>
+<rect x="1" y="1" width="398" height="128" rx="16" fill="#242078"/><rect x="1" y="100" width="398" height="29" fill="#242078"/>
+<rect x="1" y="129" width="398" height="5" fill="#B7B7B7"/>
+<g transform="translate(28 28)" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="36" cy="36" r="26" /><circle cx="36" cy="36" r="8" />
+  <path d="M36 10V28M36 44V62M10 36H28M44 36H62M18 18L30 30M42 42L54 54M54 18L42 30M30 42L18 54" /></g>
+<text x="28" y="172" font-size="23" font-weight="700" fill="#1B1A3A">Vaults and preservation</text>
+<text x="28" y="206" font-size="17" fill="#4A4A68">Controlled environments for</text><text x="28" y="230" font-size="17" fill="#4A4A68">archives, art and seed and</text><text x="28" y="254" font-size="17" fill="#4A4A68">biodiversity storage</text>
+</svg>
