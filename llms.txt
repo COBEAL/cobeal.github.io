@@ -10,6 +10,11 @@
 - [Defense infrastructure](https://cobeal.github.io/capabilities/defense-infrastructure.html): Environmental control, protective structures and secure vaults for defense and critical infrastructure.
 - [Circular economy](https://cobeal.github.io/capabilities/circular-economy.html): Cobeal designs, builds and operates waste-to-value facilities that transform waste into localized value platforms.
 
+## Blog
+
+- [All articles](https://cobeal.github.io/blog/)
+- [Mexico's General Law on the Circular Economy: What It Means for End-of-Life Tires](https://cobeal.github.io/blog/mexico-circular-economy-law-end-of-life-tires.html): How Mexico's 2026 General Law on the Circular Economy sits alongside the LGPGIR and NOM-161 rules that already govern end-of-life tires.
+
 ## Company
 
 - [cobeal.com](https://cobeal.com)
